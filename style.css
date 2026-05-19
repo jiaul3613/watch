@@ -1,0 +1,19 @@
+div{
+    text-align: center;
+}
+body{
+    padding: 20px;
+}
+
+button{
+    width: 80px;
+    height: 30px;
+    margin: 20px;
+}
+.container{
+    margin: auto;
+    padding-top: 50px;
+    width: 800px;
+    display: flex;
+    justify-content: space-between;
+}
